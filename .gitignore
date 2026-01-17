@@ -1,0 +1,26 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+/static/
+/media/
+
+# Virtual environment
+env/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# Local settings (optional)
+local_settings.py
+
+# OS specific
+.DS_Store
+Thumbs.db
