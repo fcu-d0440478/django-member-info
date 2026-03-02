@@ -8,7 +8,7 @@
 
 1. **進入專案目錄**：
    ```powershell
-   cd "c:\Users\Eric\Documents\workspace\backend website"
+   cd "c:\Users\Eric\Documents\workspace\django-member-info"
    ```
 
 2. **啟用虛擬環境** (Windows)：
@@ -25,6 +25,16 @@
    * 首頁 (預設火箭頁面): [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
    * 成員資訊頁面: [http://127.0.0.1:8000/member_info/](http://127.0.0.1:8000/member_info/)
 
+5. **跨電腦測試**：
+   * 在host的部分使用以下指令來執行
+   ```powershell
+   python manage.py runserver 0.0.0.0:8000
+   ```
+   * 如果是在本地測試，使用 localhost 或 127.0.0.1
+   * 如果是要跨電腦測試，請將 localhost 改成伺服器電腦的區域網路 IP (例如 192.168.0.43)
+   ```powershell
+   python client.py
+   ```
 ---
 
 ## 🛠 實作細節說明
